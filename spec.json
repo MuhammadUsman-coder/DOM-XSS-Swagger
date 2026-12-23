@@ -3,7 +3,7 @@
   "info": {
     "title": "QA marker title",
     "version": "1",
-    "description": "<form><math><mtext></form><form><mglyph><style></math><img src onerror=\"alert(document.domain)\">"
+    "description": "<form><math><mtext></form><form><mglyph><style></math><img src onerror=\"alert('XSS-'+document.domain)\">"
   },
   "paths": {}
 }
